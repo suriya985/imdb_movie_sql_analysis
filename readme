@@ -1,0 +1,50 @@
+IMDb Movies Data Analysis Using MySQL
+
+Project Overview
+
+This project analyses an IMDb movie dataset using MySQL to identify movie trends, popular films, top directors and revenue performance.
+
+Objectives
+
+- Explore movie and director datasets.
+- Identify popular and high-revenue movies.
+- Analyse female directors.
+- Find directors with the highest movie count and revenue.
+- Practise SQL queries and JOIN operations.
+
+Tools Used
+
+- MySQL 8.0
+- MySQL Workbench
+- SQL
+
+SQL Concepts
+
+- SELECT and WHERE
+- COUNT and SUM
+- ORDER BY and LIMIT
+- GROUP BY
+- LIKE and IN
+- INNER JOIN
+- Aggregate functions
+
+Key Findings
+
+- Total movies: 47
+- Female directors: 150
+- Top bankable movies: Avatar, Titanic and The Avengers
+- Director with most movies: Gore Verbinski
+- Highest-revenue director: James Cameron
+
+Project Files
+
+- SQL queries
+- Query output screenshots
+- Project report
+- PowerPoint presentation
+
+Author
+
+Suriya Prakash
+
+BE Mechatronics Graduate | Data Analytics
